@@ -19,7 +19,6 @@
 - Gully boy
 
 ### Hollywood  
-- Sinners
 - The Hangover
 - Tenet
 - COCO
@@ -45,14 +44,8 @@
 # Series
 - Mieruko-chan(anime)
 - The Elusive Samurai(anime)  
-- November Story - jio  
 - My Happy Marriage s2(anime)  -  Netflix  
-- Outer Banks  -  Netflix  
-- Alice in Borderland  - Netflix  
-- The Railway Men  - Netflix
 - Mumbai Diaries 26/11  - Prime
-- That Dirty Black Bag  
-- Ekam  
 - Rurouni Kenshin
 - The White Lotus  - jio
 - Pandora Hearts (anime)  
@@ -138,3 +131,5 @@
 - LunchBox
 - The Railway Men  - Netflix
 - Thiruchitrambalam
+- Alice in Borderland  - Netflix  
+- The Railway Men  - Netflix
